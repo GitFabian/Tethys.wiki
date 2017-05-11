@@ -7,4 +7,5 @@ If you plan to develop any page-based web-application on a [[LAMP]] (or WAMP whe
 * Database connection
 * User management
 * User authentification
+
 ...and will support you with a broad range of tools.
