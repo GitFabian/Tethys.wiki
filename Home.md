@@ -1,4 +1,4 @@
-Welcome to the Tethys wiki!
+Welcome to Tethys Help!
 
 [[What is Tethys?|About]]
 
