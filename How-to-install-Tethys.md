@@ -1,4 +1,2 @@
-Get to know the Tethys [[structure]] first.
-## Windows
-
-## Creation of git-submodules
+### Learn how to install Tethys:
+http://gitfabian.github.io/Tethys/install.html
